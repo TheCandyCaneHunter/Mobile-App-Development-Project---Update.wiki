@@ -1,9 +1,9 @@
 # Recipe Saver App
 
-## 📖 Project Description
+## Project Description
 Recipe Saver is an Android mobile app that allows users to save, organize, and share recipes. Users can add recipes with ingredients, steps, and tags, then search or filter them quickly. A one-tap SMS share feature makes it easy to send recipes to friends and family.
 
-## 🎯 Problem Addressed
+## Problem Addressed
 Most people store recipes as screenshots, bookmarks, or messy notes, which makes retrieval difficult. Recipe Saver solves this by offering a centralized, searchable, and organized platform.
 
 ## Platform
